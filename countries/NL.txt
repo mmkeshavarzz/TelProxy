@@ -1,11 +1,7 @@
-tg://proxy?server=194.120.230.37&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0
+tg://proxy?server=176.65.151.77&port=443&secret=dd27729feca8dbcd8008c3fa4f12d92793
 
-tg://proxy?server=194.120.230.120&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0
-
-tg://proxy?server=103.161.35.56&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0
-
-tg://proxy?server=max.kimt.click&port=443&secret=ee1b153cf06dbd43c6085c359a6702eb936d61782e6b696d742e636c69636b
-
-tg://proxy?server=aptupdate.appnormoor.online&port=443&secret=dd27729feca8dbcd8008c3fa4f12d92793
+tg://proxy?server=176.65.151.242&port=443&secret=dd27729feca8dbcd8008c3fa4f12d92793
 
 tg://proxy?server=shopify.appnormoor.online&port=443&secret=dd27729feca8dbcd8008c3fa4f12d92793
+
+tg://proxy?server=aptupdate.appnormoor.online&port=443&secret=dd27729feca8dbcd8008c3fa4f12d92793
