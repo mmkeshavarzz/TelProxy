@@ -1,15 +1,5 @@
-tg://proxy?server=85.133.219.14&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
-
-tg://proxy?server=85.133.219.12&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
-
-tg://proxy?server=85.133.219.13&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
-
-tg://proxy?server=85.133.219.11&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
+tg://proxy?server=176.117.107.179&port=443&secret=dd27729feca8dbcd8008c3fa4f12d92793
 
 tg://proxy?server=176.117.107.149&port=443&secret=dd27729feca8dbcd8008c3fa4f12d92793
 
-tg://proxy?server=176.117.107.91&port=443&secret=dd27729feca8dbcd8008c3fa4f12d92793
-
-tg://proxy?server=176.117.107.179&port=443&secret=dd27729feca8dbcd8008c3fa4f12d92793
-
-tg://proxy?server=176.117.107.50&port=443&secret=dd27729feca8dbcd8008c3fa4f12d92793
+tg://proxy?server=hope.fastprx.co.uk&port=2082&secret=76a2652b198f51c549fc328176180bb6
