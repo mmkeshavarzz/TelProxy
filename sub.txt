@@ -1,175 +1,163 @@
-tg://proxy?server=as.mkim.click&port=443&secret=ee2dfa3526fc70b7abd7a09eade6ccea1f61732e6d6b696d2e636c69636b
-
-tg://proxy?server=max.kimt.click&port=443&secret=ee1b153cf06dbd43c6085c359a6702eb936d61782e6b696d742e636c69636b
-
-tg://proxy?server=83.243.86.244&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ
-
-tg://proxy?server=85.133.196.11&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
-
 tg://proxy?server=85.133.196.10&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
-
-tg://proxy?server=85.133.219.16&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
-
-tg://proxy?server=max.kimt.click&port=443&secret=ee1b153cf06dbd43c6085c359a6702eb936d61782e6b696d742e636c69636b
-
-tg://proxy?server=194.120.230.106&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0
-
-tg://proxy?server=85.133.219.15&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
-
-tg://proxy?server=176.65.135.69&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0
-
-tg://proxy?server=hide.sincevidaokthen.co.uk&port=443&secret=15b83ef5e77d275f178d060abf6abeca
-
-tg://proxy?server=83.243.86.243&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ
-
-tg://proxy?server=fandogh.co.uk&port=4455&secret=dd104462821249bd7ac519130220c25d09
-
-tg://proxy?server=iphone.sincevidaokthen.co.uk&port=443&secret=6fad7a2d1f258d09a776c9242ff16872
-
-tg://proxy?server=94.130.69.47&port=8443&secret=104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09
-
-tg://proxy?server=167.233.184.82&port=8585&secret=7gAAAAAAAAAAAAAAAAAAAAA=
-
-tg://proxy?server=91.107.172.243&port=8443&secret=dd79e344818749bd7ac519130220c25d09
-
-tg://proxy?server=ram7.co.uk&port=4455&secret=dd104462821249bd7ac519130220c25d09
-
-tg://proxy?server=roto.sincevidaokthen.co.uk&port=443&secret=fdd43249ee326ee78fc3d8e8fdb1f2e7
-
-tg://proxy?server=194.120.230.120&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0
 
 tg://proxy?server=176.117.107.91&port=443&secret=dd27729feca8dbcd8008c3fa4f12d92793
 
-tg://proxy?server=91.107.182.41&port=8443&secret=dd79e344818749bd7ac519130220c25d09
+tg://proxy?server=85.133.219.15&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 
-tg://proxy?server=37.27.244.185&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ
-
-tg://proxy?server=95.217.135.241&port=443&secret=7pJZSUjIp-43RmluNUkNmWNkbnMuZ29vZ3xlLmNvbQ==
-
-tg://proxy?server=5.222.35.110&port=8443&secret=dd104462821249bd7ac519130220c25d09
-
-tg://proxy?server=95.217.135.241&port=443&secret=7pJZSUjIp-43RmluNUkNmWNkbnMuZ18vZ2xlLmNvbQ==
-
-tg://proxy?server=5.222.76.65&port=8443&secret=1603010200010001fc030386e24c3add
-
-tg://proxy?server=5.222.35.105&port=8880&secret=5-_AMOZrokJO9KWrB_FeBA
-
-tg://proxy?server=5.222.31.158&port=8443&secret=dd104462821249bd7ac519130220c25d09
-
-tg://proxy?server=95.217.135.241&port=443&secret=7pJZSUjIp-43RmluNUkNmWNkbnMuZ28vZ2xlImNvbG==
-
-tg://proxy?server=95.217.135.241&port=443&secret=7pJZSUjIp-43RmluNUkNmWNkbnMuZ29vZ2xlLmNvbQ=m
-
-tg://proxy?server=5.222.63.181&port=8443&secret=1603010200010001fc030386e24c3add
-
-tg://proxy?server=5.222.77.55&port=8443&secret=1603010200010001fc030386e24c3add
-
-tg://proxy?server=95.217.135.241&port=443&secret=7pJZSUjIp-43RmluNUkNmWNkbnMuZ19vZ2xlLmNvbQ==
-
-tg://proxy?server=95.217.135.241&port=443&secret=7pJZSUjIp-43RmluNUkNmWNkbnMuZ29vZ2xlImNvbG==
-
-tg://proxy?server=95.217.135.241&port=443&secret=7pJZSUjIp-43RmluNUkNmWNkbnMuZ29vZ2xlLmNvbG==
-
-tg://proxy?server=176.117.107.50&port=443&secret=dd27729feca8dbcd8008c3fa4f12d92793
-
-tg://proxy?server=95.217.135.241&port=443&secret=7pJZSUjIp-43RmluNUkNmWNkbnMuZ18vZ3xlLmNvbQ==
-
-tg://proxy?server=95.217.135.241&port=443&secret=7pJZSUjIp-43RmluNUkNmWNkbnMuZ11vZ2xlLmNvbQ==
-
-tg://proxy?server=176.117.107.179&port=443&secret=dd27729feca8dbcd8008c3fa4f12d92793
-
-tg://proxy?server=My.fastprx.co.uk&port=2052&secret=aea1191522c9b281d2633610a34e730d
+tg://proxy?server=max.kimt.click&port=443&secret=ee1b153cf06dbd43c6085c359a6702eb936d61782e6b696d742e636c69636b
 
 tg://proxy?server=176.117.107.149&port=443&secret=dd27729feca8dbcd8008c3fa4f12d92793
 
-tg://proxy?server=5.222.35.117&port=8443&secret=dd104462821249bd7ac519130220c25d09
+tg://proxy?server=194.120.230.106&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0
 
-tg://proxy?server=95.217.135.241&port=443&secret=7pJZSUjIp-43RmluNUkNmWNkbnMuZ14vZ2xlLmNvbQ==
+tg://proxy?server=194.120.230.120&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0
 
-tg://proxy?server=167.233.178.18&port=8443&secret=104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09
+tg://proxy?server=85.133.219.16&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 
-tg://proxy?server=135.181.213.101&port=8443&secret=104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09
+tg://proxy?server=85.133.196.11&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 
-tg://proxy?server=95.217.135.241&port=443&secret=7pJZSUjIp-43RmluNUkNmWNkbnMuZ15vZ2xlLmNvbQ==
+tg://proxy?server=176.65.135.69&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0
 
-tg://proxy?server=167.233.179.230&port=8443&secret=104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09
+tg://proxy?server=83.243.86.243&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 
-tg://proxy?server=5.222.21.198&port=47381&secret=5-_AMOZrokJO9KWrB_FeBA
+tg://proxy?server=91.107.182.41&port=8443&secret=dd79e344818749bd7ac519130220c25d09
 
-tg://proxy?server=91.98.98.216&port=8443&secret=104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09
+tg://proxy?server=94.249.148.56&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 
-tg://proxy?server=91.98.103.128&port=8443&secret=104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09
+tg://proxy?server=fandogh.co.uk&port=4455&secret=dd104462821249bd7ac519130220c25d09
 
-tg://proxy?server=puot.mozitop.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
+tg://proxy?server=91.107.172.243&port=8443&secret=dd79e344818749bd7ac519130220c25d09
 
-tg://proxy?server=91.98.105.145&port=8443&secret=104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09
+tg://proxy?server=94.130.69.47&port=8443&secret=104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09
 
-tg://proxy?server=pr.sincevidaokthen.co.uk&port=443&secret=ede6397df0e9f9e084513bc792cc4250
+tg://proxy?server=as.mkim.click&port=443&secret=ee2dfa3526fc70b7abd7a09eade6ccea1f61732e6d6b696d2e636c69636b
 
-tg://proxy?server=95.217.135.241&port=443&secret=7pJZSUjIp-43RmluNUkNmWNkbnMuZ29vZ2clLmNvbQ==
+tg://proxy?server=167.233.184.82&port=8585&secret=7gAAAAAAAAAAAAAAAAAAAAA=
 
-tg://proxy?server=Speed-speed.co.uk.&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d
+tg://proxy?server=83.243.86.244&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ
+
+tg://proxy?server=roto.sincevidaokthen.co.uk&port=443&secret=fdd43249ee326ee78fc3d8e8fdb1f2e7
+
+tg://proxy?server=jhndoes.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
+
+tg://proxy?server=premium.speed-benz.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 
 tg://proxy?server=91.98.102.26&port=8443&secret=104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09
 
 tg://proxy?server=you.pelastic.co.uk.&port=443&secret=ddc3b375786a3b9630e44cf87d2033a441
 
+tg://proxy?server=91.98.105.145&port=8443&secret=104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09
+
+tg://proxy?server=167.233.179.230&port=8443&secret=104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09
+
+tg://proxy?server=91.98.103.128&port=8443&secret=104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09
+
+tg://proxy?server=puot.mozitop.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
+
+tg://proxy?server=91.98.98.216&port=8443&secret=104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09
+
+tg://proxy?server=167.233.178.18&port=8443&secret=104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09
+
 tg://proxy?server=167.233.183.38&port=8443&secret=104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09
 
-tg://proxy?server=ving.mozitop.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
+tg://proxy?server=95.217.135.241&port=443&secret=7pJZSUjIp-43RmluNUkNmWNkbnMuZ29vZ2xlLmNvbG==
 
-tg://proxy?server=its.fastprx.co.uk&port=2086&secret=d2289d65c760a8245e24ffc2e3a3ba27
+tg://proxy?server=5.222.77.55&port=8443&secret=1603010200010001fc030386e24c3add
+
+tg://proxy?server=5.222.21.198&port=47381&secret=5-_AMOZrokJO9KWrB_FeBA
+
+tg://proxy?server=95.217.135.241&port=443&secret=7pJZSUjIp-43RmluNUkNmWNkbnMuZ28vZ2xlImNvbG==
+
+tg://proxy?server=5.222.35.105&port=8880&secret=5-_AMOZrokJO9KWrB_FeBA
+
+tg://proxy?server=135.181.213.101&port=8443&secret=104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09
+
+tg://proxy?server=95.217.135.241&port=443&secret=7pJZSUjIp-43RmluNUkNmWNkbnMuZ11vZ2xlLmNvbQ==
+
+tg://proxy?server=5.222.76.65&port=8443&secret=1603010200010001fc030386e24c3add
+
+tg://proxy?server=5.222.31.158&port=8443&secret=dd104462821249bd7ac519130220c25d09
+
+tg://proxy?server=95.217.135.241&port=443&secret=7pJZSUjIp-43RmluNUkNmWNkbnMuZ29vZ2xlImNvbG==
+
+tg://proxy?server=95.217.135.241&port=443&secret=7pJZSUjIp-43RmluNUkNmWNkbnMuZ29vZ2xlLmNvbQ=m
+
+tg://proxy?server=5.222.63.181&port=8443&secret=1603010200010001fc030386e24c3add
+
+tg://proxy?server=95.217.135.241&port=443&secret=7pJZSUjIp-43RmluNUkNmWNkbnMuZ14vZ2xlLmNvbQ==
+
+tg://proxy?server=95.217.135.241&port=443&secret=7pJZSUjIp-43RmluNUkNmWNkbnMuZ29vZ2clLmNvbQ==
+
+tg://proxy?server=5.222.35.110&port=8443&secret=dd104462821249bd7ac519130220c25d09
+
+tg://proxy?server=95.217.135.241&port=443&secret=7pJZSUjIp-43RmluNUkNmWNkbnMuZ18vZ3xlLmNvbQ==
+
+tg://proxy?server=5.222.35.117&port=8443&secret=dd104462821249bd7ac519130220c25d09
+
+tg://proxy?server=95.217.135.241&port=443&secret=7pJZSUjIp-43RmluNUkNmWNkbnMuZ19vZ2xlLmNvbQ==
+
+tg://proxy?server=im.dumaniltd.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
+
+tg://proxy?server=95.217.135.241&port=443&secret=7pJZSUjIp-43RmluNUkNmWNkbnMuZ29vZ3xlLmNvbQ==
+
+tg://proxy?server=95.217.135.241&port=443&secret=7pJZSUjIp-43RmluNUkNmWNkbnMuZ15vZ2xlLmNvbQ==
+
+tg://proxy?server=95.217.135.241&port=443&secret=7pJZSUjIp-43RmluNUkNmWNkbnMuZ18vZ2xlLmNvbQ==
+
+tg://proxy?server=max.kimt.click&port=443&secret=ee1b153cf06dbd43c6085c359a6702eb936d61782e6b696d742e636c69636b
+
+tg://proxy?server=one.horizon555.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
+
+tg://proxy?server=tazenafas.dingi3.co.uk&port=4455&secret=dd104462821249bd7ac519130220c25d09
+
+tg://proxy?server=ccc.horizon555.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
+
+tg://proxy?server=cdnpulse.org&port=443&secret=ee7e185e117250b203d3b1524c9199e5b0686f66662e7275
+
+tg://proxy?server=predator-artist.top&port=853&secret=ee54ce330e4690cc297d2b031ff3f288b06d742e616b656e61692e636c69636b
+
+tg://proxy?server=Speed-speed.co.uk.&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d
+
+tg://proxy?server=pr.sincevidaokthen.co.uk&port=443&secret=ede6397df0e9f9e084513bc792cc4250
+
+tg://proxy?server=Hel-hi.co.uk.&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d
 
 tg://proxy?server=bo0ji.co.uk.&port=443&secret=ddf0eeb0bd9adc4fd4a93994ee3b2a216b
+
+tg://proxy?server=hide.sincevidaokthen.co.uk&port=443&secret=15b83ef5e77d275f178d060abf6abeca
 
 tg://proxy?server=broxy.saatchi.space&port=443&secret=ddf0eeb0bd9adc4fd4a93994ee3b2a216b
 
 tg://proxy?server=nyakawai.shop&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275
 
-tg://proxy?server=api.hoodfarm.io&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
-
-tg://proxy?server=premium.speed-benz.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
-
-tg://proxy?server=jhndoes.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
-
-tg://proxy?server=Hel-hi.co.uk.&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d
-
-tg://proxy?server=exiscos.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
-
-tg://proxy?server=im.dumaniltd.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
-
-tg://proxy?server=freeconnect.lol&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275
-
-tg://proxy?server=one.horizon555.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
-
-tg://proxy?server=ccc.horizon555.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
-
-tg://proxy?server=predator-artist.top&port=853&secret=ee54ce330e4690cc297d2b031ff3f288b06d742e616b656e61692e636c69636b
-
-tg://proxy?server=tazenafas.dingi3.co.uk&port=4455&secret=dd104462821249bd7ac519130220c25d09
-
-tg://proxy?server=jadaid.pspro9.co.uk&port=4455&secret=dd104462821249bd7ac519130220c25d09
+tg://proxy?server=ultraproxy.shop&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275
 
 tg://proxy?server=1719ph1a.ir.ir.ir.meli-n12.info&port=8443&secret=dd104462821249bd7ac519130220c25d09
 
-tg://proxy?server=matrixxx.wtf&port=443&secret=ee9250b2b65b8921d01a306376fc2dd2ca6d617472697878782e777466
-
-tg://proxy?server=hope.fastprx.co.uk&port=2082&secret=76a2652b198f51c549fc328176180bb6
-
-tg://proxy?server=static.b-telega.shop&port=443&secret=ee9a3f90be73d8392fd072f9860a2699de7374617469632e622d74656c6567612e73686f70
-
-tg://proxy?server=matrixxx.vip&port=443&secret=eed0c83b444210a4302be4b1fe17714d4e6d617472697878782e766970
-
-tg://proxy?server=A2.callofdutyc.com&port=2083&secret=df9cb1eb497ea0e49d3b1af2cb774e6d
-
-tg://proxy?server=matrixxx.vip&port=443&secret=eed0c83b444210a4302be4b1fe17714d4e6d617472697878782e766970
-
-tg://proxy?server=matrixxx.wtf&port=443&secret=ee9250b2b65b8921d01a306376fc2dd2ca6d617472697878782e777466
+tg://proxy?server=ram7.co.uk&port=4455&secret=dd104462821249bd7ac519130220c25d09
 
 tg://proxy?server=naznazi.co.uk&port=4455&secret=dd104462821249bd7ac519130220c25d09
 
-tg://proxy?server=pk1.kobonatak.com&port=443&secret=7ohDCesPcfxPjM3C-pzVFUtwazEua29ib25hdGFrLmNvbQ
-
 tg://proxy?server=you.1py.ir&port=443&secret=ddf0eeb0bd9adc4fd4a93994ee3b2a216b
 
+tg://proxy?server=static.b-telega.shop&port=443&secret=ee9a3f90be73d8392fd072f9860a2699de7374617469632e622d74656c6567612e73686f70
+
+tg://proxy?server=api.hoodfarm.io&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
+
+tg://proxy?server=matrixxx.wtf&port=443&secret=ee9250b2b65b8921d01a306376fc2dd2ca6d617472697878782e777466
+
 tg://proxy?server=my.1py.ir&port=443&secret=ddf0eeb0bd9adc4fd4a93994ee3b2a216b
+
+tg://proxy?server=ving.mozitop.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
+
+tg://proxy?server=iphone.sincevidaokthen.co.uk&port=443&secret=6fad7a2d1f258d09a776c9242ff16872
+
+tg://proxy?server=pk1.kobonatak.com&port=443&secret=7ohDCesPcfxPjM3C-pzVFUtwazEua29ib25hdGFrLmNvbQ
+
+tg://proxy?server=matrixxx.wtf&port=443&secret=ee9250b2b65b8921d01a306376fc2dd2ca6d617472697878782e777466
+
+tg://proxy?server=176.117.107.179&port=443&secret=dd27729feca8dbcd8008c3fa4f12d92793
+
+tg://proxy?server=176.117.107.50&port=443&secret=dd27729feca8dbcd8008c3fa4f12d92793
+
+tg://proxy?server=A2.callofdutyc.com&port=2083&secret=df9cb1eb497ea0e49d3b1af2cb774e6d
