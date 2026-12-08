@@ -1,1 +1,1 @@
-tg://proxy?server=s8dja5.masi.ir.he6fhd.ru&port=8443&secret=dd104462821249bd7ac519130220c25d09
+tg://proxy?server=mci.ertasf.co.uk&port=8443&secret=dd104462821249bd7ac519130220c25d09
