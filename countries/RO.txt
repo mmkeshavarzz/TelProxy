@@ -1,7 +1,11 @@
 tg://proxy?server=152.237.230.106&port=443&secret=eeef830c043276cb791a3998fe2002da6a7570646174652e6d6963726f736f66742e636f6d
 
-tg://proxy?server=185.126.237.143&port=4455&secret=dd104462821249bd7ac519130220c25d09
+tg://proxy?server=fandogh.co.uk&port=4455&secret=dd104462821249bd7ac519130220c25d09
 
 tg://proxy?server=185.126.237.124&port=4455&secret=dd104462821249bd7ac519130220c25d09
 
+tg://proxy?server=185.126.237.143&port=4455&secret=dd104462821249bd7ac519130220c25d09
+
 tg://proxy?server=jadaid.pspro9.co.uk&port=4455&secret=dd104462821249bd7ac519130220c25d09
+
+tg://proxy?server=tazenafas.dingi3.co.uk&port=4455&secret=dd104462821249bd7ac519130220c25d09
