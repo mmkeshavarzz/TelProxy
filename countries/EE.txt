@@ -1,1 +1,1 @@
-tg://proxy?server=media.maxim-api.com&port=18443&secret=ee888d29ec050419c2d69ddc04a4bf12d86d656469612e6d6178696d2d6170692e636f6d
+tg://proxy?server=193.5.250.153&port=443&secret=b5d512deda6557a38b03e22b921bf062
