@@ -1,1 +1,1 @@
-tg://proxy?server=xxmatrixx.top&port=853&secret=eee4508d288bf81791177a2f5e73ac06cf6d617472697878782e746f70
+tg://proxy?server=67.159.52.118&port=443&secret=a4fe5aa1555a2a037da9a96bb22f1e84
