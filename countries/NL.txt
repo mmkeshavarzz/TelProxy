@@ -1,7 +1,13 @@
-tg://proxy?server=185.19.33.209&port=443&secret=dd07b443fdee53dba88e5faf5d058a82d9
-
 tg://proxy?server=185.19.33.212&port=443&secret=dd07b443fdee53dba88e5faf5d058a82d9
 
-tg://proxy?server=max.kimt.click&port=443&secret=ee1b153cf06dbd43c6085c359a6702eb936d61782e6b696d742e636c69636b
+tg://proxy?server=45.94.31.240&port=443&secret=EERighJJvXrFGRMCIMJdCQ
 
-tg://proxy?server=hajmohsen.ertasf.co.uk&port=8443&secret=dd104462821249bd7ac519130220c25d09
+tg://proxy?server=ykima.davay.click&port=443&secret=ee06dfdbdf271bab18c6b606484c237384796b696d612e64617661792e636c69636b
+
+tg://proxy?server=sholi.cactostel.site&port=443&secret=dd07b443fdee53dba88e5faf5d058a82d9
+
+tg://proxy?server=newvorod.cactostel.site&port=443&secret=dd07b443fdee53dba88e5faf5d058a82d9
+
+tg://proxy?server=ykima.davay.click&port=443&secret=ee06dfdbdf271bab18c6b606484c237384796b696d612e64617661792e636c69636b
+
+tg://proxy?server=185.19.33.209&port=443&secret=dd07b443fdee53dba88e5faf5d058a82d9
