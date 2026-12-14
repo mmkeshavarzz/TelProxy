@@ -1,3 +1,3 @@
 tg://proxy?server=185.19.40.94&port=4455&secret=dd104462821249bd7ac519130220c25d09
 
-tg://proxy?server=yakarimabad.online&port=4455&secret=dd104462821249bd7ac519130220c25d09
+tg://proxy?server=185.19.40.108&port=4455&secret=dd104462821249bd7ac519130220c25d09
