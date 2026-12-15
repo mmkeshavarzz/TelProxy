@@ -1,25 +1,25 @@
-tg://proxy?server=ridgethunder.brenktech.com&port=8443&secret=ee5f9acd8b0cc448c42829dff982efd49c72696467657468756e6465722e6272656e6b746563682e636f6d
+tg://proxy?server=www.prxtg.top&port=443&secret=ee4274afdce63c4c3a2b341bad09220a047777772e70727874672e746f70
 
-tg://proxy?server=reed.valencaroast.com&port=8443&secret=ee16c9da495be8fdc1a3b862cca8acd887726565642e76616c656e6361726f6173742e636f6d
+tg://proxy?server=apple.brenktech.com&port=8443&secret=eeadd68ea1c8f82c30e2bedad311c4271c6170706c652e6272656e6b746563682e636f6d
 
-tg://proxy?server=cloveR.silkgalaxy.click&port=443&secret=ee3c8522eb08f052da4a79f17354743409636c6f7665722e73696c6b67616c6178792e636c69636b
+tg://proxy?server=amber.dornavolt.com&port=8443&secret=ee4b0c7ce22fbf78a95e1beee3435aed6a616d6265722e646f726e61766f6c742e636f6d
 
-tg://proxy?server=cherry.brenktech.com&port=8443&secret=eea0ab0c4fecabe69d1f332d42db7ebcdf6368657272792e6272656e6b746563682e636f6d
+tg://proxy?server=w2b.silkgalaxy.click&port=8443&secret=ee40f777d1f3aefb14e1af4f7b464571467732622e73696c6b67616c6178792e636c69636b
 
-tg://proxy?server=PetAl.sorrelbay.xyz&port=8443&secret=ee16c9da495be8fdc1a3b862cca8acd887706574726f766963682e7275
+tg://proxy?server=star.valencaroast.com&port=8443&secret=ee83ea5cdece6c69c66f88fe2e71bd0b2c737461722e76616c656e6361726f6173742e636f6d
+
+tg://proxy?server=silver.valencaroast.com&port=8443&secret=ee83ea5cdece6c69c66f88fe2e71bd0b2c73696c7665722e76616c656e6361726f6173742e636f6d
+
+tg://proxy?server=fable.brenktech.com&port=8443&secret=eeadd68ea1c8f82c30e2bedad311c4271c6661626c652e6272656e6b746563682e636f6d
 
 tg://proxy?server=top.fastprx.top&port=443&secret=ee2eaa3efe26957df17447871a78aa19b0786170692e6f7a6f6e2e7275
 
-tg://proxy?server=max.fastprx.top&port=443&secret=eecfa453767a4b15622b61914eced57051706574726f766963682e7275
+tg://proxy?server=jUnipeR.ashwren.xyz&port=8443&secret=eeadd68ea1c8f82c30e2bedad311c4271c706574726f766963682e7275
+
+tg://proxy?server=anchorpolar.brenktech.com&port=8443&secret=eeadd68ea1c8f82c30e2bedad311c4271c616e63686f72706f6c61722e6272656e6b746563682e636f6d
 
 tg://proxy?server=www.prxtg.top&port=443&secret=ee4274afdce63c4c3a2b341bad09220a047777772e70727874672e746f70
 
-tg://proxy?server=www.prxtg.top&port=443&secret=ee4274afdce63c4c3a2b341bad09220a047777772e70727874672e746f70
+tg://proxy?server=w2a.silkgalaxy.click&port=8443&secret=ee40f777d1f3aefb14e1af4f7b464571467732612e73696c6b67616c6178792e636c69636b
 
-tg://proxy?server=cotton.brenktech.com&port=8443&secret=ee5f9acd8b0cc448c42829dff982efd49c636f74746f6e2e6272656e6b746563682e636f6d
-
-tg://proxy?server=stonedrift.brenktech.com&port=8443&secret=eea0ab0c4fecabe69d1f332d42db7ebcdf73746f6e6564726966742e6272656e6b746563682e636f6d
-
-tg://proxy?server=mobile.prxtg.top&port=443&secret=ee8ae40a2aa7554a058f3340b6449e4e666d6f62696c652e70727874672e746f70
-
-tg://proxy?server=thiSTle.paperteapot.com&port=8443&secret=ee3c8522eb08f052da4a79f1735474340974686973746c652e7061706572746561706f742e636f6d
+tg://proxy?server=autumn.dornavolt.com&port=8443&secret=ee4b0c7ce22fbf78a95e1beee3435aed6a617574756d6e2e646f726e61766f6c742e636f6d
