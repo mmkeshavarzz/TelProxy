@@ -1,11 +1,1 @@
-tg://proxy?server=185.19.33.212&port=443&secret=dd07b443fdee53dba88e5faf5d058a82d9
-
-tg://proxy?server=185.19.33.209&port=443&secret=dd07b443fdee53dba88e5faf5d058a82d9
-
 tg://proxy?server=45.94.31.240&port=443&secret=EERighJJvXrFGRMCIMJdCQ
-
-tg://proxy?server=newvorod.cactostel.site&port=443&secret=dd07b443fdee53dba88e5faf5d058a82d9
-
-tg://proxy?server=sholi.cactostel.site&port=443&secret=dd07b443fdee53dba88e5faf5d058a82d9
-
-tg://proxy?server=mkima.davay.click&port=443&secret=ee39300be14c4d54704c92416d555fa7026d6b696d612e64617661792e636c69636b
