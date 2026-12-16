@@ -1,45 +1,51 @@
-tg://proxy?server=31.77.57.248&port=443&secret=ee68e32015794244550fdc96f22d6f8fd07777772e6d6963726f736f66742e636f6d
+tg://proxy?server=91.99.200.199&port=8443&secret=dd104462821249bd7ac519130220c25d09
 
 tg://proxy?server=31.77.57.248&port=443&secret=7mjjIBV5QkRVD9yW8i1vj9B3d3cubWljcm9zb2Z0LmNvbQ
 
 tg://proxy?server=91.98.133.81&port=8443&secret=dd104462821249bd7ac519130220c25d09
 
+tg://proxy?server=188.245.240.40&port=8443&secret=dd104462821249bd7ac519130220c25d09
+
 tg://proxy?server=91.98.132.181&port=8443&secret=dd104462821249bd7ac519130220c25d09
 
-tg://proxy?server=91.107.160.196&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0
+tg://proxy?server=31.77.57.248&port=443&secret=ee68e32015794244550fdc96f22d6f8fd07777772e6d6963726f736f66742e636f6d
 
-tg://proxy?server=168.119.142.46&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0
-
-tg://proxy?server=hope.fastprx.co.uk&port=2082&secret=76a2652b198f51c549fc328176180bb6
+tg://proxy?server=www.prxtg.top&port=443&secret=ee4274afdce63c4c3a2b341bad09220a047777772e70727874672e746f70
 
 tg://proxy?server=666.loplopp.online&port=443&secret=ee0e4390d36e8978a06b22860bce0bd06f3636362e6c6f706c6f70702e6f6e6c696e65
 
-tg://proxy?server=take.fastprx.co.uk&port=2052&secret=d504bbceee548bfbd85697159a309b46
+tg://proxy?server=premium.speed-benz.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
+
+tg://proxy?server=dns.speed-benz.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
+
+tg://proxy?server=666.loplopp.online&port=443&secret=ee0e4390d36e8978a06b22860bce0bd06f3636362e6c6f706c6f70702e6f6e6c696e65
 
 tg://proxy?server=yyfdchiyf.co.uk&port=443&secret=EERighJJvXrFGRMCIMJdCQ
 
-tg://proxy?server=666.loplopp.online&port=443&secret=ee0e4390d36e8978a06b22860bce0bd06f3636362e6c6f706c6f70702e6f6e6c696e65
-
-tg://proxy?server=simone.cactostel.site&port=443&secret=ddf3e89a67d4c41c8adb6fd5175a0a0606
+tg://proxy?server=ving.mozitop.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 
 tg://proxy?server=puot.mozitop.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 
+tg://proxy?server=alexander.cactostel.site&port=443&secret=dd41fc5ab8cbf4bccea789a49a465ef662
+
+tg://proxy?server=www.prxtg.top&port=443&secret=ee4274afdce63c4c3a2b341bad09220a047777772e70727874672e746f70
+
 tg://proxy?server=jhndoes.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 
-tg://proxy?server=support.infinityhalo.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
+tg://proxy?server=take.fastprx.co.uk&port=2052&secret=d504bbceee548bfbd85697159a309b46
 
 tg://proxy?server=ir.closcloud.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 
 tg://proxy?server=im.dumaniltd.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 
-tg://proxy?server=mobile.prxtg.top&port=443&secret=ee8ae40a2aa7554a058f3340b6449e4e666d6f62696c652e70727874672e746f70
-
-tg://proxy?server=max.fastprx.top&port=443&secret=eecfa453767a4b15622b61914eced57051706574726f766963682e7275
-
 tg://proxy?server=exiscos.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
+
+tg://proxy?server=e3fand.fesgheli.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
+
+tg://proxy?server=hope.fastprx.co.uk&port=2082&secret=76a2652b198f51c549fc328176180bb6
 
 tg://proxy?server=mmd2.mci.abrdns.com&port=8443&secret=dd104462821249bd7ac519130220c25d09
 
-tg://proxy?server=1.mci.abrdns.com&port=8443&secret=dd104462821249bd7ac519130220c25d09
-
 tg://proxy?server=pr.6ml.ir&port=443&secret=ddf0eeb0bd9adc4fd4a93994ee3b2a216b
+
+tg://proxy?server=my.1py.ir&port=443&secret=ddf0eeb0bd9adc4fd4a93994ee3b2a216b
