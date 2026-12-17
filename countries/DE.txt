@@ -1,27 +1,15 @@
-tg://proxy?server=666.loplopp.online&port=443&secret=ee0e4390d36e8978a06b22860bce0bd06f3636362e6c6f706c6f70702e6f6e6c696e65
+tg://proxy?server=31.77.57.248&port=443&secret=ee68e32015794244550fdc96f22d6f8fd07777772e6d6963726f736f66742e636f6d
 
 tg://proxy?server=31.77.57.248&port=443&secret=7mjjIBV5QkRVD9yW8i1vj9B3d3cubWljcm9zb2Z0LmNvbQ
 
-tg://proxy?server=31.77.57.248&port=443&secret=ee68e32015794244550fdc96f22d6f8fd07777772e6d6963726f736f66742e636f6d
-
-tg://proxy?server=Yaghoub.Leys.Safari.ir.igakwvwa.info.&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ
-
-tg://proxy?server=ving.mozitop.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
-
-tg://proxy?server=puot.mozitop.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
-
-tg://proxy?server=take.fastprx.co.uk&port=2052&secret=d504bbceee548bfbd85697159a309b46
-
 tg://proxy?server=666.loplopp.online&port=443&secret=ee0e4390d36e8978a06b22860bce0bd06f3636362e6c6f706c6f70702e6f6e6c696e65
-
-tg://proxy?server=hope.fastprx.co.uk&port=2082&secret=76a2652b198f51c549fc328176180bb6
 
 tg://proxy?server=premium.speed-benz.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 
-tg://proxy?server=max.fastprx.top&port=443&secret=eecfa453767a4b15622b61914eced57051706574726f766963682e7275
+tg://proxy?server=take.fastprx.co.uk&port=2052&secret=d504bbceee548bfbd85697159a309b46
+
+tg://proxy?server=Yaghoub.Leys.Safari.ir.igakwvwa.info.&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ
+
+tg://proxy?server=bimeh.my-moon.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 
 tg://proxy?server=top.fastprx.top&port=443&secret=ee2eaa3efe26957df17447871a78aa19b0786170692e6f7a6f6e2e7275
-
-tg://proxy?server=pr.6ml.ir&port=443&secret=ddf0eeb0bd9adc4fd4a93994ee3b2a216b
-
-tg://proxy?server=my.1py.ir&port=443&secret=ddf0eeb0bd9adc4fd4a93994ee3b2a216b
