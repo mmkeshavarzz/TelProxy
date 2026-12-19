@@ -1,27 +1,27 @@
 tg://proxy?server=91.107.160.196&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0
 
-tg://proxy?server=olivefable.brenktech.com&port=8443&secret=ee9f58ceb54a574a4997c3d06ae6ae3fa36f6c6976656661626c652e6272656e6b746563682e636f6d
-
 tg://proxy?server=pewo0m.cactostel.site&port=443&secret=dd3fb350b32fe1428eb0a3d432f9db6b96
 
-tg://proxy?server=river.ostrelcraft.com&port=443&secret=ee0d26252934bc51c462b3ff58e0fe53ce72697665722e6f737472656c63726166742e636f6d
-
-tg://proxy?server=e3fand.fesgheli.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
-
-tg://proxy?server=yyfdchiyf.co.uk&port=443&secret=EERighJJvXrFGRMCIMJdCQ
-
-tg://proxy?server=pinebrook.paperteapot.com&port=8443&secret=ee0d26252934bc51c462b3ff58e0fe53ce70696e6562726f6f6b2e7061706572746561706f742e636f6d
-
-tg://proxy?server=ir.closcloud.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
-
-tg://proxy?server=speed.runserver.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
-
-tg://proxy?server=mobile.prxtg.top&port=443&secret=ee8ae40a2aa7554a058f3340b6449e4e666d6f62696c652e70727874672e746f70
-
-tg://proxy?server=support.infinityhalo.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
-
-tg://proxy?server=lemon.dornavolt.com&port=8443&secret=ee871ae1e69f028a16ddc3d46a230c48316c656d6f6e2e646f726e61766f6c742e636f6d
+tg://proxy?server=cobaltflora.dornavolt.com&port=8443&secret=ee871ae1e69f028a16ddc3d46a230c4831636f62616c74666c6f72612e646f726e61766f6c742e636f6d
 
 tg://proxy?server=tulippalm.brenktech.com&port=8443&secret=ee9f58ceb54a574a4997c3d06ae6ae3fa374756c697070616c6d2e6272656e6b746563682e636f6d
 
+tg://proxy?server=pinebrook.paperteapot.com&port=8443&secret=ee0d26252934bc51c462b3ff58e0fe53ce70696e6562726f6f6b2e7061706572746561706f742e636f6d
+
+tg://proxy?server=lemon.dornavolt.com&port=8443&secret=ee871ae1e69f028a16ddc3d46a230c48316c656d6f6e2e646f726e61766f6c742e636f6d
+
+tg://proxy?server=yyfdchiyf.co.uk&port=443&secret=EERighJJvXrFGRMCIMJdCQ
+
+tg://proxy?server=river.ostrelcraft.com&port=443&secret=ee0d26252934bc51c462b3ff58e0fe53ce72697665722e6f737472656c63726166742e636f6d
+
+tg://proxy?server=support.infinityhalo.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
+
+tg://proxy?server=e3fand.fesgheli.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
+
+tg://proxy?server=ir.closcloud.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ
+
+tg://proxy?server=olivefable.brenktech.com&port=8443&secret=ee9f58ceb54a574a4997c3d06ae6ae3fa36f6c6976656661626c652e6272656e6b746563682e636f6d
+
 tg://proxy?server=www.prxtg.top&port=443&secret=ee4274afdce63c4c3a2b341bad09220a047777772e70727874672e746f70
+
+tg://proxy?server=mobile.prxtg.top&port=443&secret=ee8ae40a2aa7554a058f3340b6449e4e666d6f62696c652e70727874672e746f70
