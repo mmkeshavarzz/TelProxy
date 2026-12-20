@@ -1,7 +1,9 @@
+tg://proxy?server=harbor.valencaroast.com&port=8443&secret=ee28ad95997c54e65abe7daf6b0fc96988686172626f722e76616c656e6361726f6173742e636f6d
+
+tg://proxy?server=pinemeadow.paperteapot.com&port=443&secret=ee51e77f76e5b82ebb521c946110cdd0e670696e656d6561646f772e7061706572746561706f742e636f6d
+
+tg://proxy?server=baymeadow.valencaroast.com&port=8443&secret=eed242117f265be868ba9e8d247750b9626261796d6561646f772e76616c656e6361726f6173742e636f6d
+
+tg://proxy?server=cherrystone.valencaroast.com&port=8443&secret=ee28ad95997c54e65abe7daf6b0fc9698863686572727973746f6e652e76616c656e6361726f6173742e636f6d
+
 tg://proxy?server=azure.valencaroast.com&port=8443&secret=eec8c59c69280e0bb57e5f4e90cbf7c876617a7572652e76616c656e6361726f6173742e636f6d
-
-tg://proxy?server=embercrystal.valencaroast.com&port=8443&secret=eec8c59c69280e0bb57e5f4e90cbf7c876656d6265726372797374616c2e76616c656e6361726f6173742e636f6d
-
-tg://proxy?server=cometsage.brenktech.com&port=8443&secret=eecac99ecf849825c59b9dcad58c449cd8636f6d6574736167652e6272656e6b746563682e636f6d
-
-tg://proxy?server=mobile.prxtg.top&port=443&secret=ee8ae40a2aa7554a058f3340b6449e4e666d6f62696c652e70727874672e746f70
