@@ -1,7 +1,15 @@
-tg://proxy?server=starjade.brenktech.com&port=8443&secret=eed86dad42c8c59439f3bba221a381c6b2737461726a6164652e6272656e6b746563682e636f6d
+tg://proxy?server=lotusrose.dornavolt.com&port=8443&secret=eef068e3028ec88e7423fef36af345dd576c6f747573726f73652e646f726e61766f6c742e636f6d
 
-tg://proxy?server=falcon.brenktech.com&port=8443&secret=eee3c6c602fd02398dae83e20af80c7bc166616c636f6e2e6272656e6b746563682e636f6d
+tg://proxy?server=birch.valencaroast.com&port=8443&secret=eea8652a7b4f9ab0f8cc63e41736465f0f62697263682e76616c656e6361726f6173742e636f6d
 
 tg://proxy?server=grove.valencaroast.com&port=8443&secret=ee266a7867d90561f739e46dac9d0960ed67726f76652e76616c656e6361726f6173742e636f6d
 
+tg://proxy?server=starjade.brenktech.com&port=8443&secret=eed86dad42c8c59439f3bba221a381c6b2737461726a6164652e6272656e6b746563682e636f6d
+
 tg://proxy?server=opalglade.brenktech.com&port=8443&secret=eed86dad42c8c59439f3bba221a381c6b26f70616c676c6164652e6272656e6b746563682e636f6d
+
+tg://proxy?server=baypath.valencaroast.com&port=8443&secret=eea8652a7b4f9ab0f8cc63e41736465f0f626179706174682e76616c656e6361726f6173742e636f6d
+
+tg://proxy?server=mistpath.valencaroast.com&port=8443&secret=eea8652a7b4f9ab0f8cc63e41736465f0f6d697374706174682e76616c656e6361726f6173742e636f6d
+
+tg://proxy?server=foxcotton.valencaroast.com&port=8443&secret=ee266a7867d90561f739e46dac9d0960ed666f78636f74746f6e2e76616c656e6361726f6173742e636f6d

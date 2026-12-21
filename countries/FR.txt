@@ -1,1 +1,1 @@
-tg://proxy?server=217.60.252.225&port=443&secret=dddf3b8a760a51f2fd7c24f8a2fc26327f
+tg://proxy?server=45.65.8.174&port=443&secret=dd27729feca8dbcd8008c3fa4f12d92793

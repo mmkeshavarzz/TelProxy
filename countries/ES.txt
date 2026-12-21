@@ -1,1 +1,1 @@
-tg://proxy?server=yastatic.co.uk&port=443&secret=ee4d529b445ca1cfa716b340ef99877570727a796d68702e79617374617469632e6e6574
+tg://proxy?server=www.afusbansdkfi.info.&port=8081&secret=EERighJJvXrFGRMCIMJdCQ
