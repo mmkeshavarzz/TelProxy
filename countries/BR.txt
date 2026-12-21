@@ -1,5 +1,1 @@
-tg://proxy?server=misthaven.valencaroast.com&port=8443&secret=eed242117f265be868ba9e8d247750b9626d697374686176656e2e76616c656e6361726f6173742e636f6d
-
-tg://proxy?server=baymeadow.valencaroast.com&port=8443&secret=eed242117f265be868ba9e8d247750b9626261796d6561646f772e76616c656e6361726f6173742e636f6d
-
-tg://proxy?server=haven.dornavolt.com&port=8443&secret=ee53ce4a3aa6e9ed665e3fe70723baced9686176656e2e646f726e61766f6c742e636f6d
+tg://proxy?server=hazel.dornavolt.com&port=8443&secret=ee53ce4a3aa6e9ed665e3fe70723baced968617a656c2e646f726e61766f6c742e636f6d
