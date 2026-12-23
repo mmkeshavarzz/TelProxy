@@ -1,1 +1,7 @@
-tg://proxy?server=prismsierra.dornavolt.com&port=8443&secret=ee6c84985905d9392c3aaac168ce73501c707269736d7369657272612e646f726e61766f6c742e636f6d
+tg://proxy?server=mistridge.valencaroast.com&port=8443&secret=ee4ceaa9419c02ddc0299ce83598280d726d69737472696467652e76616c656e6361726f6173742e636f6d
+
+tg://proxy?server=sun.brenktech.com&port=8443&secret=ee69aa841f73ba7e3785a2a37d26b65c3a73756e2e6272656e6b746563682e636f6d
+
+tg://proxy?server=mistridge.valencaroast.com&port=8443&secret=ee65a5f91b1f1764efca6f3eac760863b36d69737472696467652e76616c656e6361726f6173742e636f6d
+
+tg://proxy?server=sky.dornavolt.com&port=8443&secret=ee6c84985905d9392c3aaac168ce73501c736b792e646f726e61766f6c742e636f6d
