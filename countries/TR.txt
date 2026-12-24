@@ -1,3 +1,1 @@
-tg://proxy?server=media.davay.click&port=443&secret=ee06dfdbdf271bab18c6b606484c237384796b696d612e64617661792e636c69636b
-
-tg://proxy?server=media.kimt.click&port=443&secret=ee1b153cf06dbd43c6085c359a6702eb936d61782e6b696d742e636c69636b
+tg://proxy?server=206.1.103.128&port=8443&secret=dd90463e5ae59d00a674ce7acf1fbde9cd

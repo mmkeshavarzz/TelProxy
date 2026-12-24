@@ -1,1 +1,3 @@
+tg://proxy?server=82.40.62.129&port=8443&secret=dd295a1000e66581c2311b029814bdc991
+
 tg://proxy?server=static.b-telega.shop&port=443&secret=ee9a3f90be73d8392fd072f9860a2699de7374617469632e622d74656c6567612e73686f70
