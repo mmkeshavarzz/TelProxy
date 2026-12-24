@@ -1,1 +1,1 @@
-tg://proxy?server=shared.ddproxy.xyz&port=443&secret=eedddddddddddddddddddddddddddddddd6d2e6265626f6f2e7275
+tg://proxy?server=45.65.8.174&port=443&secret=dd27729feca8dbcd8008c3fa4f12d92793

@@ -1,3 +1,5 @@
+tg://proxy?server=94.183.203.127&port=443&secret=8ab657a7dc20c566dec2da8c37fca122
+
 tg://proxy?server=45.94.31.240&port=443&secret=EERighJJvXrFGRMCIMJdCQ
 
 tg://proxy?server=45.94.31.200&port=443&secret=EERighJJvXrFGRMCIMJdCQ

@@ -1,1 +1,1 @@
-tg://proxy?server=media.davay.click&port=443&secret=ee06dfdbdf271bab18c6b606484c237384796b696d612e64617661792e636c69636b
+tg://proxy?server=0418.ir.meli-n13.info&port=8443&secret=104462821249bd7ac519130220c25d09
