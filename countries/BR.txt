@@ -1,3 +1,7 @@
+tg://proxy?server=amberdawn.brenktech.com&port=8443&secret=ee54dfb7a5854011f39c784a830829be68616d6265726461776e2e6272656e6b746563682e636f6d
+
 tg://proxy?server=pebble.dornavolt.com&port=8443&secret=ee6c11739d793b35cf4fedeec7564dbd14706562626c652e646f726e61766f6c742e636f6d
 
-tg://proxy?server=mistridge.valencaroast.com&port=8443&secret=ee65a5f91b1f1764efca6f3eac760863b36d69737472696467652e76616c656e6361726f6173742e636f6d
+tg://proxy?server=mossgalaxy.valencaroast.com&port=8443&secret=eeed1b5072b35c3f702548d837efff3b6c6d6f737367616c6178792e76616c656e6361726f6173742e636f6d
+
+tg://proxy?server=brookcrystal.dornavolt.com&port=8443&secret=ee6c11739d793b35cf4fedeec7564dbd1462726f6f6b6372797374616c2e646f726e61766f6c742e636f6d
