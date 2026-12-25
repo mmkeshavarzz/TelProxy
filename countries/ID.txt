@@ -1,0 +1,3 @@
+tg://proxy?server=horizonivory.valencaroast.com&port=8443&secret=eeed1b5072b35c3f702548d837efff3b6c686f72697a6f6e69766f72792e76616c656e6361726f6173742e636f6d
+
+tg://proxy?server=azure.valencaroast.com&port=8443&secret=eeed1b5072b35c3f702548d837efff3b6c617a7572652e76616c656e6361726f6173742e636f6d

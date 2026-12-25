@@ -1,15 +1,15 @@
-tg://proxy?server=62.60.223.80&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
-
-tg://proxy?server=62.60.223.55&port=8080&secret=EERighJJvXrFGRMCIMJdCQ
-
-tg://proxy?server=85.133.196.85&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
-
 tg://proxy?server=62.60.223.105&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 
-tg://proxy?server=85.133.196.125&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
-
-tg://proxy?server=62.60.223.70&port=8080&secret=EERighJJvXrFGRMCIMJdCQ
+tg://proxy?server=85.133.219.37&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 
 tg://proxy?server=62.60.223.125&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 
+tg://proxy?server=85.133.196.125&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
+
+tg://proxy?server=85.133.196.85&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
+
 tg://proxy?server=85.133.196.105&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
+
+tg://proxy?server=85.133.219.47&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
+
+tg://proxy?server=62.60.223.80&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
