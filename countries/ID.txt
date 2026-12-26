@@ -1,3 +1,1 @@
-tg://proxy?server=orDers.cedarbakes.com&port=8443&secret=ee0cadff10d214940c11d8c2047aa1ff456f616b2e74617276656e6c6f6769632e636f6d
-
-tg://proxy?server=deLiVery.tamarwood.com&port=8443&secret=ee0cadff10d214940c11d8c2047aa1ff45616c646572706174682e6272656e6b746563682e636f6d
+tg://proxy?server=jaMS.quincebarn.com&port=8443&secret=eebeffee0a0a710b522f3c2ed78712d4c372697665722e6b657374726f627974652e636f6d
