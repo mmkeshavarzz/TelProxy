@@ -1,1 +1,1 @@
-tg://proxy?server=jaMS.quincebarn.com&port=8443&secret=eebeffee0a0a710b522f3c2ed78712d4c372697665722e6b657374726f627974652e636f6d
+tg://proxy?server=meNu.cedarbakes.com&port=8443&secret=ee5a456b6f1e0fe215d03fe8e5309b348d6f616b2e74617276656e6c6f6769632e636f6d
