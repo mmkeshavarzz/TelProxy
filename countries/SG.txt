@@ -1,5 +1,1 @@
-tg://proxy?server=Tables.tamarwood.com&port=8443&secret=ee5a456b6f1e0fe215d03fe8e5309b348d616c646572706174682e6272656e6b746563682e636f6d
-
-tg://proxy?server=pastRY.lanternloaf.com&port=8443&secret=eebeffee0a0a710b522f3c2ed78712d4c36865617468706174682e646f726e61766f6c742e636f6d
-
 tg://proxy?server=67.159.52.118&port=443&secret=eea4fe5aa1555a2a037da9a96bb22f1e847777772e676f6f676c652e636f6d
