@@ -1,3 +1,1 @@
-tg://proxy?server=pastrY.lanternloaf.com&port=8443&secret=ee906edd65b59fa18ee8618b51ffa7e7ae6865617468706174682e646f726e61766f6c742e636f6d
-
 tg://proxy?server=67.159.52.118&port=443&secret=eea4fe5aa1555a2a037da9a96bb22f1e847777772e676f6f676c652e636f6d
