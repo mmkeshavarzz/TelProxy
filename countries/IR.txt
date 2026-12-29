@@ -1,21 +1,19 @@
-tg://proxy?server=62.60.223.75&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
-
-tg://proxy?server=62.60.223.80&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
+tg://proxy?server=85.133.196.125&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 
 tg://proxy?server=85.133.219.123&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 
+tg://proxy?server=62.60.223.80&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
+
+tg://proxy?server=85.133.196.85&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
+
 tg://proxy?server=62.60.223.125&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 
-tg://proxy?server=62.60.223.105&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
-
-tg://proxy?server=85.133.196.105&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
+tg://proxy?server=62.60.223.30&port=8080&secret=EERighJJvXrFGRMCIMJdCQ
 
 tg://proxy?server=62.60.223.40&port=8080&secret=EERighJJvXrFGRMCIMJdCQ
 
-tg://proxy?server=85.133.196.125&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
-
 tg://proxy?server=85.133.196.65&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 
-tg://proxy?server=85.133.196.85&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
+tg://proxy?server=85.133.219.133&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 
 tg://proxy?server=api.esantion.info&port=443&secret=AAAAAAAAAAAAAAAAAAAAAA==
