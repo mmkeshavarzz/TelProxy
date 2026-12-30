@@ -1,7 +1,17 @@
-tg://proxy?server=bUns.lanternloaf.com&port=8443&secret=ee17749404d562f64136ba25c6f4163d796865617468706174682e646f726e61766f6c742e636f6d
+tg://proxy?server=top.fastprx.top&port=443&secret=ee2eaa3efe26957df17447871a78aa19b0786170692e6f7a6f6e2e7275
 
-tg://proxy?server=oRders.cedarbakes.com&port=8443&secret=ee0c935561cabb6ca6e9199d01ee1829386f616b2e74617276656e6c6f6769632e636f6d
+tg://proxy?server=mobile.prxtg.top&port=443&secret=ee8ae40a2aa7554a058f3340b6449e4e666d6f62696c652e70727874672e746f70
 
-tg://proxy?server=Menu.cedarbakes.com&port=8443&secret=ee711fb715d5bf0c1290b0b53a0e834d616f616b2e74617276656e6c6f6769632e636f6d
+tg://proxy?server=max.fastprx.top&port=443&secret=eecfa453767a4b15622b61914eced57051706574726f766963682e7275
 
-tg://proxy?server=catalOg.tamarwood.com&port=8443&secret=ee711fb715d5bf0c1290b0b53a0e834d61616c646572706174682e6272656e6b746563682e636f6d
+tg://proxy?server=mobile.prxtg.top&port=443&secret=ee8ae40a2aa7554a058f3340b6449e4e666d6f62696c652e70727874672e746f70
+
+tg://proxy?server=boost.fastprx.top&port=443&secret=ee5099fb539ecaf232c0f374bfcefd0265626f6f73742e666173747072782e746f70
+
+tg://proxy?server=online.prxtg.top&port=443&secret=eeb0e34b2c1bef72ac06b44351571b978e6f6e6c696e652e70727874672e746f70
+
+tg://proxy?server=www.prxtg.top&port=443&secret=ee4274afdce63c4c3a2b341bad09220a047777772e70727874672e746f70
+
+tg://proxy?server=top.fastprx.top&port=443&secret=ee2eaa3efe26957df17447871a78aa19b0786170692e6f7a6f6e2e7275
+
+tg://proxy?server=www.prxtg.top&port=443&secret=ee4274afdce63c4c3a2b341bad09220a047777772e70727874672e746f70
