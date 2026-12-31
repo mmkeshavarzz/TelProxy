@@ -1,13 +1,11 @@
+tg://proxy?server=185.19.33.63&port=443&secret=eed685c28dc6aa2cd989f8c90344159be47777772e6d6963726f736f66742e636f6d
+
 tg://proxy?server=185.19.33.63&port=8444&secret=eed573e4a55fa0596921e28bd350efd6177777772e6d6963726f736f66742e636f6d
-
-tg://proxy?server=176.65.135.69&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0
-
-tg://proxy?server=194.120.230.26&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0
 
 tg://proxy?server=45.94.31.200&port=443&secret=EERighJJvXrFGRMCIMJdCQ
 
-tg://proxy?server=185.19.33.63&port=443&secret=eed685c28dc6aa2cd989f8c90344159be47777772e6d6963726f736f66742e636f6d
-
-tg://proxy?server=194.120.230.40&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0
-
 tg://proxy?server=45.94.31.240&port=443&secret=EERighJJvXrFGRMCIMJdCQ
+
+tg://proxy?server=45.133.209.41&port=443&secret=eeNEgYdJvXrFGRMCIMJdCQ
+
+tg://proxy?server=vpn.noeye.top&port=443&secret=ee87933ee6d9a2dbe7f673a4152db26a04706574726f766963682e7275
