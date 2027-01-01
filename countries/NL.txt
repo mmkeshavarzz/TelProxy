@@ -1,1 +1,1 @@
-tg://proxy?server=vpn.noeye.top&port=443&secret=ee87933ee6d9a2dbe7f673a4152db26a04706574726f766963682e7275
+tg://proxy?server=awd.subaru-volga.com&port=443&secret=ee54701e1686de96a44721501a7bee9e4c6c796e657474652e6d79726b612e6469676974616c

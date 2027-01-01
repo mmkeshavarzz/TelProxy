@@ -1,1 +1,5 @@
-tg://proxy?server=tvoi.click&port=443&secret=eea83df4f3734cf67efb5ede2d0810360274766f692e636c69636b
+tg://proxy?server=web.my-miner.info.&port=8443&secret=EERighJJvXrFGRMCIMjdCQ
+
+tg://proxy?server=Harry-Butter.my-miner.info.&port=8443&secret=EERighJJvXrFGRMCIMjdCQ
+
+tg://proxy?server=api.my-miner.info.&port=8443&secret=EERighJJvXrFGRMCIMjdCQ
