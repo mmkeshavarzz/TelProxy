@@ -1,39 +1,27 @@
-tg://proxy?server=quincebArN.com&port=8443&secret=eefa785f3928589264d2ec1f93576cea817175696e63656261726e2e636f6d
-
-tg://proxy?server=laNternloaf.com&port=8443&secret=eefa785f3928589264d2ec1f93576cea816c616e7465726e6c6f61662e636f6d
-
 tg://proxy?server=quincEbarN.com&port=8443&secret=ee99d70df7dca76a6b1090856749b9ccfd7175696e63656261726e2e636f6d
 
-tg://proxy?server=laNternloaf.com&port=8443&secret=eea35d56150622d57095c7860a198535726c616e7465726e6c6f61662e636f6d
-
-tg://proxy?server=quinceBarn.com&port=8443&secret=eea35d56150622d57095c7860a198535727175696e63656261726e2e636f6d
-
-tg://proxy?server=ORchard.quincebarn.com&port=8443&secret=eefb35a459facee4545b91a80ac30fd8c672697665722e6b657374726f627974652e636f6d
-
-tg://proxy?server=bReAd.orchardloaf.com&port=8443&secret=eef1f532391c0ff2df74948fbb6220e32f6d69737472696467652e76616c656e6361726f6173742e636f6d
-
-tg://proxy?server=pasTrY.lanternloaf.com&port=8443&secret=eefb35a459facee4545b91a80ac30fd8c66865617468706174682e646f726e61766f6c742e636f6d
-
-tg://proxy?server=Cakes.cedarbakes.com&port=8443&secret=eeede129209dbbd21d51627906012582556f616b2e74617276656e6c6f6769632e636f6d
+tg://proxy?server=quincebArN.com&port=8443&secret=eefa785f3928589264d2ec1f93576cea817175696e63656261726e2e636f6d
 
 tg://proxy?server=lantErnloaF.com&port=8443&secret=ee99d70df7dca76a6b1090856749b9ccfd6c616e7465726e6c6f61662e636f6d
 
-tg://proxy?server=harvEst.quincebarn.com&port=8443&secret=eed2ea37961f0007a110e8ca659e71ecd272697665722e6b657374726f627974652e636f6d
+tg://proxy?server=laNternloaf.com&port=8443&secret=eea35d56150622d57095c7860a198535726c616e7465726e6c6f61662e636f6d
 
 tg://proxy?server=jaMS.quincebarn.com&port=8443&secret=eeb9ea184af929f57b56893a0155cbc9af6a616d732e7175696e63656261726e2e636f6d
 
-tg://proxy?server=cruSt.lanternloaf.com&port=8443&secret=eed2ea37961f0007a110e8ca659e71ecd26865617468706174682e646f726e61766f6c742e636f6d
+tg://proxy?server=buNs.lanternloaf.com&port=8443&secret=eed773a1b6f498fd0c0580f433f9d1e14862756e732e6c616e7465726e6c6f61662e636f6d
 
-tg://proxy?server=paStry.lanternloaf.com&port=8443&secret=eeb9ea184af929f57b56893a0155cbc9af7061737472792e6c616e7465726e6c6f61662e636f6d
-
-tg://proxy?server=Recipes.orchardloaf.com&port=8443&secret=eee8ef05f93ea342c9373a9c51aa77d2986d69737472696467652e76616c656e6361726f6173742e636f6d
-
-tg://proxy?server=ceramICs.harborkiln.com&port=8443&secret=ee2e204a6ae022fb3e8fffb0ac66a3081e62617972696467652e76616c656e6361726f6173742e636f6d
-
-tg://proxy?server=CAtalog.tamarwood.com&port=8443&secret=eeede129209dbbd21d5162790601258255616c646572706174682e6272656e6b746563682e636f6d
+tg://proxy?server=oRcharD.quincebarn.com&port=8443&secret=eed773a1b6f498fd0c0580f433f9d1e1486f7263686172642e7175696e63656261726e2e636f6d
 
 tg://proxy?server=caFe.orchardloaf.com&port=8443&secret=ee2e204a6ae022fb3e8fffb0ac66a3081e6d69737472696467652e76616c656e6361726f6173742e636f6d
 
-tg://proxy?server=StuDio.harborkiln.com&port=8443&secret=eee8ef05f93ea342c9373a9c51aa77d29862617972696467652e76616c656e6361726f6173742e636f6d
+tg://proxy?server=paStry.lanternloaf.com&port=8443&secret=eeb9ea184af929f57b56893a0155cbc9af7061737472792e6c616e7465726e6c6f61662e636f6d
 
-tg://proxy?server=galleRy.harborkiln.com&port=8443&secret=eef1f532391c0ff2df74948fbb6220e32f62617972696467652e76616c656e6361726f6173742e636f6d
+tg://proxy?server=quinceBarn.com&port=8443&secret=eea35d56150622d57095c7860a198535727175696e63656261726e2e636f6d
+
+tg://proxy?server=HarboRkiln.com&port=8443&secret=ee818f400a1c2baf3ebc491c4a8fdd0b35686172626f726b696c6e2e636f6d
+
+tg://proxy?server=orcharDloaf.com&port=8443&secret=ee818f400a1c2baf3ebc491c4a8fdd0b356f7263686172646c6f61662e636f6d
+
+tg://proxy?server=laNternloaf.com&port=8443&secret=eefa785f3928589264d2ec1f93576cea816c616e7465726e6c6f61662e636f6d
+
+tg://proxy?server=ceramICs.harborkiln.com&port=8443&secret=ee2e204a6ae022fb3e8fffb0ac66a3081e62617972696467652e76616c656e6361726f6173742e636f6d
