@@ -1,5 +1,31 @@
-tg://proxy?server=lantErnloaF.com&port=8443&secret=ee99d70df7dca76a6b1090856749b9ccfd6c616e7465726e6c6f61662e636f6d
+tg://proxy?server=hArborKiln.com&port=8443&secret=ee1df370b71398515601eb5c8c94805b00686172626f726b696c6e2e636f6d
 
-tg://proxy?server=quinceBarn.com&port=8443&secret=eea35d56150622d57095c7860a198535727175696e63656261726e2e636f6d
+tg://proxy?server=orcharDloaf.com&port=8443&secret=ee818f400a1c2baf3ebc491c4a8fdd0b356f7263686172646c6f61662e636f6d
 
-tg://proxy?server=jaMS.quincebarn.com&port=8443&secret=eeb9ea184af929f57b56893a0155cbc9af6a616d732e7175696e63656261726e2e636f6d
+tg://proxy?server=cakEs.cedarbakes.com&port=8443&secret=eeaa8c7ab2ac862cce13aa9e71e5b95cb26f616b2e74617276656e6c6f6769632e636f6d
+
+tg://proxy?server=ceramICs.harborkiln.com&port=8443&secret=ee6f6979d83786d5c5f5ccb0a963396031636572616d6963732e686172626f726b696c6e2e636f6d
+
+tg://proxy?server=HarboRkiln.com&port=8443&secret=ee818f400a1c2baf3ebc491c4a8fdd0b35686172626f726b696c6e2e636f6d
+
+tg://proxy?server=rEciPes.orchardloaf.com&port=8443&secret=ee6f6979d83786d5c5f5ccb0a963396031726563697065732e6f7263686172646c6f61662e636f6d
+
+tg://proxy?server=tamaRwoOd.com&port=8443&secret=ee350e698298d5a49e34038094e17cb7be616c646572706174682e6272656e6b746563682e636f6d
+
+tg://proxy?server=oRcharD.quincebarn.com&port=8443&secret=eed773a1b6f498fd0c0580f433f9d1e1486f7263686172642e7175696e63656261726e2e636f6d
+
+tg://proxy?server=orchardlOaF.com&port=8443&secret=ee1df370b71398515601eb5c8c94805b006f7263686172646c6f61662e636f6d
+
+tg://proxy?server=buNs.lanternloaf.com&port=8443&secret=eed773a1b6f498fd0c0580f433f9d1e14862756e732e6c616e7465726e6c6f61662e636f6d
+
+tg://proxy?server=buNs.lanternloaf.com&port=8443&secret=eed0cc2f37c330e86da77b5e4b7476e4a662756e732e6c616e7465726e6c6f61662e636f6d
+
+tg://proxy?server=cafE.orchardloaf.com&port=8443&secret=eeff932a6d4b88f2c8ade50f9004ff6686636166652e6f7263686172646c6f61662e636f6d
+
+tg://proxy?server=GallEry.harborkiln.com&port=8443&secret=eeff932a6d4b88f2c8ade50f9004ff668667616c6c6572792e686172626f726b696c6e2e636f6d
+
+tg://proxy?server=cEdaRbakes.com&port=8443&secret=ee350e698298d5a49e34038094e17cb7be6f616b2e74617276656e6c6f6769632e636f6d
+
+tg://proxy?server=Jams.quincebarn.com&port=8443&secret=eed0cc2f37c330e86da77b5e4b7476e4a66a616d732e7175696e63656261726e2e636f6d
+
+tg://proxy?server=Delivery.tamarwood.com&port=8443&secret=eeaa8c7ab2ac862cce13aa9e71e5b95cb2616c646572706174682e6272656e6b746563682e636f6d
